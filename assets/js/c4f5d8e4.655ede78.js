@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunktemp_book=globalThis.webpackChunktemp_book||[]).push([[634],{192(o,t,n){n.r(t),n.d(t,{default:()=>r});n(6540);var s=n(6347),e=n(4586),i=n(4848);const r=function(){const{siteConfig:o}=(0,e.A)();return(0,i.jsx)(s.rd,{to:"/english-diary/intro"})}}}]);
